@@ -13,6 +13,8 @@
 
 ### 02 기능
 
-<br>
-
 #### 🔗Assignment 1
+#### 🔗Assignment 2
+#### 🔗Assignment 3
+
+<br><br>
