@@ -1,6 +1,6 @@
 ## 📁 eBrainStudy Wiki
 
-### 01 소개
+> ### 01 소개
 
 #### Assignment 1~3
 
